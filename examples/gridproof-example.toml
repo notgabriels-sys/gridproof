@@ -1,0 +1,32 @@
+[setup]
+title = "Example visual layout guides"
+project = "Example Artist"
+requirements_basis = "Fictional art-direction declarations for local review only; not platform or printer specifications."
+
+[[canvases]]
+position = 1
+id = "cover-square"
+label = "Fictional square cover"
+width_px = 3000
+height_px = 3000
+margin_top_px = 180
+margin_right_px = 180
+margin_bottom_px = 180
+margin_left_px = 180
+columns = 12
+gutter_px = 30
+state = "locked"
+
+[[canvases]]
+position = 2
+id = "story-portrait"
+label = "Fictional portrait story"
+width_px = 1080
+height_px = 1920
+margin_top_px = 200
+margin_right_px = 90
+margin_bottom_px = 200
+margin_left_px = 90
+columns = 6
+gutter_px = 20
+state = "draft"
